@@ -8,9 +8,8 @@
 
 ## 📦 安装方法
 
-1. 前往 [Releases](../../releases) 下载最新的 `ctf-solver.skill` 文件
-2. 打开 Claude → **Customize → Skills → +**
-3. 上传 `.skill` 文件，完成安装
+1. 前往 [Releases](../../releases) 下载最新的 `ctf-solver.zip` 文件
+2. 在相应页面上传 `.zip` 文件，完成安装
 
 ---
 
